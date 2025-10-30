@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "imie": "Janusz",
+    "pensja": 4000
+  },
+  {
+    "id": 2,
+    "imie": "Marek",
+    "pensja": 5500
+  },
+  {
+    "id": 3,
+    "imie": "Ola Kowalska",
+    "pensja": 5000.0
+  }
+]
